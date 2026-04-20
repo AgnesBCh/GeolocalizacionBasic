@@ -1,6 +1,6 @@
 //  ContentView.swift
 //  GeolocalizacionBasic
-// Conectando a git 2
+// Conectando a git y push
 import SwiftUI
 import SwiftData
 import MapKit
